@@ -2,6 +2,7 @@ Install Powershell 7.
 Clone this repository or download the zip file.
 
 Edit the script (e.g.):
+
 ```
     $config = @(
         @{
@@ -22,5 +23,7 @@ Edit the script (e.g.):
         }
     )
 ```
+
 In this case, the script will delete the worldserver.conf file, create a copy of the worldserver.conf.dist, rename it to "worldserver.conf" and then edit the file according to the "edits" array (e.g. replacing "DataDir = "."" with "DataDir = "data"").
+
 You can add as many files and edits as you want.
